@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Testing
+test_server.py
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Service account key (security - don't deploy this!)
+bigquery-key.json
+
+# MCP wrapper (local use only)
+mcp_wrapper.js
+mcp_config.json
+
+# Documentation
+README.md
+CLAUDE_CODE_USAGE.md
